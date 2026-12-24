@@ -1,16 +1,18 @@
-## Hi there 👋
+# Abdullah Al Hadi
 
-<!--
-**abdullahalhadi325-svg/abdullahalhadi325-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of Future Builders Venture Studio (FBVS), based in Moulvibazar, Bangladesh. I build websites, apps and free tools for Bangladeshi founders, sellers and small businesses, and I am learning to build in public with open source.
 
-Here are some ideas to get you started:
+## Building now
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Future Builders Venture Studio — people first, products next. Free tools and community for founders and sellers, then the website, app or product that solves the real problem. https://future-builders-venture.vercel.app
+- Jarvis Companion — an offline-first Bangla voice assistant for Android. https://github.com/abdullahalhadi325-svg/Jarvis-Companion
+
+## Focus
+
+Websites and landing pages, mobile apps, e-commerce tools for F-commerce sellers, and practical AI assistants that work on low-end phones.
+
+## Contact
+
+- Portfolio: https://abdullahalhadi.vercel.app
+- FBVS: https://github.com/futurebuildersvs
+- Email: fbventure.contact@gmail.com
