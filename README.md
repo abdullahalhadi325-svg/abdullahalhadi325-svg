@@ -19,6 +19,18 @@ of original agent skills from that work.
 | [Future Builders Venture Studio](https://futurebuildersvs.indevs.in/) | People first, products next — free tools and community for founders and sellers, then the website, app or product that solves the real problem |
 | [Portfolio](https://abdullahalhadi.vercel.app) | Selected work, services and contact |
 
+## Featured demos
+
+Live, clickable concept systems — sample data, honest Concept Project labels,
+each with a guided tour and reset:
+
+| Demo | What it shows | Live |
+| --- | --- | --- |
+| [HisabPro ERP / POS](https://github.com/abdullahalhadi325-svg/hisabpro-erp) | Mobile-first ERP + POS for Bangladeshi small shops: billing, inventory, due ledger, purchases, expenses, reports, staff roles | [Live demo](https://hisabpro-erp-demo.vercel.app) |
+| [VESTO Menswear E-commerce](https://github.com/abdullahalhadi325-svg/vesto-ecommerce) | Shop filters, size-wise stock, cart with coupon, COD checkout, order tracking, admin | [Live demo](https://vesto-ecommerce-demo.vercel.app) |
+| [Noor Academy School ERP + LMS](https://github.com/abdullahalhadi325-svg/noor-academy-erp) | Bengali-first admission, attendance, fees, results with GPA, routine, notices, LMS quizzes | [Live demo](https://noor-academy-erp-demo.vercel.app) |
+| [LeadFlow CRM](https://github.com/abdullahalhadi325-svg/leadflow-crm) | Pipeline Kanban, follow-up tasks, WhatsApp templates, lead timeline, team reports | [Live demo](https://leadflow-crm-demo-six.vercel.app) |
+
 ## What I work with
 
 Kotlin and Android · TypeScript · React / Next.js · Supabase · Vercel ·
